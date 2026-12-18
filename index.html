@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nitin Sharma · Backend Platform Engineer</title>
+<meta name="description" content="Nitin Sharma, Senior Lead Engineer, Backend Platform at Bavio Interactive. Distributed systems, multi-cluster Kubernetes and engineering leadership.">
+<meta property="og:title" content="Nitin Sharma · Backend Platform Engineer">
+<meta property="og:description" content="9+ years building backend platforms. 25+ services built, 13+ in production.">
+<meta property="og:type" content="profile">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232563eb'/%3E%3Ctext x='16' y='21.5' font-family='system-ui,sans-serif' font-size='14' font-weight='700' fill='white' text-anchor='middle'%3ENS%3C/text%3E%3C/svg%3E">
+<style>
+:root {
+  --bg: #ffffff; --surface: #f6f7f9; --text: #111827; --muted: #5b6475;
+  --line: #e4e7ec; --accent: #2563eb; --accent-soft: #e8efff; --on-accent: #ffffff;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0c0f14; --surface: #151a22; --text: #e8ebf0; --muted: #98a2b3;
+          --line: #252c38; --accent: #6b9bff; --accent-soft: #1a2540; --on-accent: #0c0f14; }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--text);
+  font: 16px/1.65 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 20px; }
+nav { position: sticky; top: 0; z-index: 5; background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+nav .wrap { display: flex; gap: 20px; align-items: center; height: 56px; overflow-x: auto; }
+nav b { margin-right: auto; white-space: nowrap; }
+nav a { color: var(--muted); font-size: 14px; white-space: nowrap; }
+header { padding: 72px 0 48px; }
+h1 { font-size: clamp(32px, 6vw, 48px); line-height: 1.1; margin: 0 0 12px; letter-spacing: -0.02em; }
+.role { font-size: 19px; margin: 0 0 6px; }
+.sub { color: var(--muted); margin: 0 0 24px; }
+.links { display: flex; flex-wrap: wrap; gap: 10px; }
+.btn { display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 8px;
+  border: 1px solid var(--line); color: var(--text); font-size: 14px; font-weight: 500; }
+.btn:hover { border-color: var(--accent); text-decoration: none; }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.btn svg { width: 16px; height: 16px; fill: currentColor; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); gap: 12px; margin: 40px 0 0; }
+.stat { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
+.stat b { display: block; font-size: 28px; line-height: 1.2; }
+.stat span { color: var(--muted); font-size: 14px; }
+section { padding: 48px 0; border-top: 1px solid var(--line); scroll-margin-top: 56px; }
+h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); margin: 0 0 24px; }
+h3 { font-size: 17px; margin: 0 0 10px; }
+p { margin: 0 0 14px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 14px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 20px; }
+.card p { color: var(--muted); font-size: 15px; margin: 0; }
+.card ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 15px; }
+.card li { margin: 4px 0; }
+.card li b { color: var(--text); font-weight: 600; }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+.tag { background: var(--accent-soft); color: var(--accent); border-radius: 999px; padding: 4px 12px; font-size: 13px; font-weight: 500; }
+.tl { list-style: none; margin: 0; padding: 0; }
+.tl li { display: grid; grid-template-columns: 160px 1fr; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.tl li:last-child { border-bottom: 0; }
+.tl time { color: var(--muted); font-size: 14px; padding-top: 2px; }
+.tl .co { color: var(--muted); }
+.tl small { display: block; color: var(--muted); font-size: 14px; margin-top: 4px; }
+@media (max-width: 560px) { .tl li { grid-template-columns: 1fr; gap: 2px; } }
+footer { padding: 40px 0 56px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <b>Nitin Sharma</b>
+  <a href="#about">About</a><a href="#built">Work</a><a href="#stack">Stack</a><a href="#career">Career</a><a href="#education">Education</a>
+</div></nav>
+
+<main class="wrap">
+<header>
+  <h1>Nitin Sharma</h1>
+  <p class="role">Senior Lead Engineer, Backend Platform · <b>Bavio Interactive</b></p>
+  <p class="sub">Distributed systems · Platform engineering · Engineering leadership · New Delhi, India</p>
+  <div class="links">
+    <a class="btn primary" href="https://www.linkedin.com/in/nitinsharma649/"><svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a>
+    <a class="btn" href="https://github.com/NitinSharma649"><svg viewBox="0 0 24 24"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.1.9 2.2v3.3c0 .3.1.7.8.6A12 12 0 0 0 12 .3"/></svg>GitHub</a>
+    <a class="btn" href="https://orcid.org/0009-0008-9112-9438"><svg viewBox="0 0 24 24"><path d="M12 0a12 12 0 1 0 0 24 12 12 0 0 0 0-24zM7.4 18.1H5.9V7.4h1.5v10.7zM6.6 6.1a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm3.3 12V7.4h4c3.8 0 5.5 2.7 5.5 5.4 0 2.9-2.3 5.4-5.5 5.4h-4zm1.5-1.4h2.4c3.4 0 4.2-2.6 4.2-4 0-2.3-1.5-4-4.3-4h-2.3v8z"/></svg>ORCID</a>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>9+</b><span>years in software</span></div>
+    <div class="stat"><b>25+</b><span>services built</span></div>
+    <div class="stat"><b>13+</b><span>services in production</span></div>
+    <div class="stat"><b>3,000+</b><span>commits shipped</span></div>
+  </div>
+</header>
+
+<section id="about">
+  <h2>About</h2>
+  <p>I'm a backend and platform engineering leader with <b>9+ years</b> of software experience. I spent 7.5 of those years at Moonshine Technology building real-money gaming platforms (PokerBaazi, CardBaazi, Baazi Games, PokerBoss, CoinPoker). I was <b>promoted four times</b>, from Full-Stack Engineer to Senior Lead Engineer, and spent the last year in an acting Engineering Manager role.</p>
+  <p>Today I lead the Backend Platform team at <b>Bavio Interactive</b>. The team owns the reliability and evolution of <b>13+ production services</b> and runs multi-cluster Kubernetes, ML-based cluster allocation and zero-downtime deployments.</p>
+  <div class="grid" style="margin-top:24px">
+    <div class="card"><h3>🧭 Leadership</h3><p>I own delivery across product lines and run hiring and technical evaluations. I mentored 3 engineers to SDE3-level ownership, an SDE1 who was promoted to SDE2, and an intern who became an Associate SDE.</p></div>
+    <div class="card"><h3>🏗️ Architecture</h3><p>I built a back-office platform from scratch, broke a monolith into REST APIs and microservices, and led a full Node.js/TypeScript backend redesign.</p></div>
+    <div class="card"><h3>☸️ Platform</h3><p>Terraform provisions the whole system in one click. I also led the Docker and Kubernetes adoption, multi-arch builds, zero-downtime deploys and ML-based cluster allocation.</p></div>
+    <div class="card"><h3>🛡️ Incident response</h3><p>After a security incident, I led the emergency migration of the API layer to Lumen in about 15 days.</p></div>
+  </div>
+</section>
+
+<section id="built">
+  <h2>What I've built</h2>
+  <p>3,000+ commits across 40+ production services in real-money gaming: poker, rummy and partner platforms.</p>
+  <div class="grid" style="margin-top:20px">
+    <div class="card"><h3>♠️ Poker game engine &amp; platform</h3><ul>
+      <li><b>Poker engine core</b> and its public and private game APIs</li>
+      <li><b>Server allocation service:</b> ML-based allocation across multi-cluster Kubernetes</li>
+      <li><b>Game server &amp; lobby:</b> real-time table listing backed by Redis</li>
+      <li><b>State sync service</b> across game services</li>
+      <li><b>Poker odds engine</b> over gRPC</li>
+      <li><b>Game data services:</b> hand history, notes, leaderboards</li>
+      <li><b>Platform gateway:</b> Nginx edge routing</li>
+    </ul></div>
+    <div class="card"><h3>⚡ Backend-for-frontend &amp; serverless</h3><ul>
+      <li><b>BFF layer</b> for the game clients</li>
+      <li><b>AWS Lambda services:</b> leaderboards and player notes</li>
+      <li><b>Ticketing, game login API and accounting tooling</b></li>
+      <li><b>Bot clients</b> for game-server testing, plus engine CI/CD tooling</li>
+    </ul></div>
+    <div class="card"><h3>🏗️ Back office, web &amp; partner platforms</h3><ul>
+      <li><b>PokerBaazi back office:</b> built from scratch (800+ commits)</li>
+      <li><b>Rummy web platform</b>, website APIs and back office</li>
+      <li><b>Partner &amp; affiliate APIs</b> and vendor integrations</li>
+      <li><b>OAuth, location compliance, KYC migration</b> and notifications</li>
+    </ul></div>
+    <div class="card"><h3>☁️ Infra &amp; engineering standards</h3><ul>
+      <li><b>Terraform</b> for one-click provisioning</li>
+      <li><b>Internal service frameworks:</b> one standard way to build services</li>
+      <li><b>Monorepo pipelines</b>, JMeter load testing and boilerplates</li>
+      <li><b>Git workflow</b> that replaced a broken team setup</li>
+    </ul></div>
+  </div>
+</section>
+
+<section id="stack">
+  <h2>Tech stack</h2>
+  <h3>Backend</h3>
+  <div class="tags"><span class="tag">Node.js</span><span class="tag">TypeScript</span><span class="tag">Java</span><span class="tag">Kotlin</span><span class="tag">Spring Boot</span><span class="tag">Python</span><span class="tag">PHP</span><span class="tag">Laravel</span><span class="tag">Lumen</span><span class="tag">gRPC</span><span class="tag">REST</span><span class="tag">Microservices</span></div>
+  <h3>Cloud &amp; DevOps</h3>
+  <div class="tags"><span class="tag">AWS (EC2, ECS, ECR, Lambda, API Gateway, ALB)</span><span class="tag">Kubernetes</span><span class="tag">Docker</span><span class="tag">Terraform</span><span class="tag">Nginx</span><span class="tag">Bitbucket Pipelines</span><span class="tag">Linux</span></div>
+  <h3>Data &amp; frontend</h3>
+  <div class="tags"><span class="tag">MySQL</span><span class="tag">Redis</span><span class="tag">React</span><span class="tag">Angular</span></div>
+  <h3>Leadership</h3>
+  <div class="tags"><span class="tag">Engineering management</span><span class="tag">Hiring &amp; interviewing</span><span class="tag">Mentoring</span><span class="tag">Delivery management</span><span class="tag">System design</span></div>
+</section>
+
+<section id="career">
+  <h2>Career</h2>
+  <ol class="tl">
+    <li><time>Nov 2026 – now</time><div><b>Senior Lead Engineer, Backend Platform</b> <span class="co">· Bavio Interactive</span><small>Leading the Backend Platform team: multi-cluster Kubernetes, ML-based allocation, zero-downtime deploys.</small></div></li>
+    <li><time>Jan 2025 – Oct 2026</time><div><b>Senior Lead Engineer, Backend Platform</b> <span class="co">· Moonshine Technology</span><small>Acting EM. Owned delivery across business verticals and 13+ production services, plus hiring and mentoring.</small></div></li>
+    <li><time>Jul 2023 – Dec 2024</time><div><b>Lead Engineer</b> <span class="co">· Moonshine Technology</span><small>Moved services onto Kubernetes and extended Terraform to one-click provisioning.</small></div></li>
+    <li><time>Apr 2021 – Jun 2023</time><div><b>Technical Lead</b> <span class="co">· Moonshine Technology</span><small>Led the Node.js/TypeScript backend redesign and containerised services with Docker.</small></div></li>
+    <li><time>Jul 2020 – Mar 2021</time><div><b>Senior Development Engineer</b> <span class="co">· Moonshine Technology</span><small>Completed the back-office platform and led the 15-day emergency migration to Lumen.</small></div></li>
+    <li><time>Jul 2019 – Jun 2020</time><div><b>Full-Stack Engineer</b> <span class="co">· Moonshine Technology</span><small>Set up the team Git workflow, started the new back office and began breaking up the monolith.</small></div></li>
+    <li><time>Jul 2018 – Jul 2019</time><div><b>Full Stack Developer</b> <span class="co">· Delaine Technologies</span><small>Laravel web apps with payment gateways, server setup, SSL and push notifications.</small></div></li>
+    <li><time>Feb 2018 – Jul 2018</time><div><b>Frontend Developer</b> <span class="co">· Muser</span><small>Web interfaces in Angular, TypeScript, SCSS and Bootstrap.</small></div></li>
+    <li><time>Jan 2017 – Mar 2017</time><div><b>Internship Trainee</b> <span class="co">· DRDO</span><small>Estimating the direction of arrival of a sound source in air.</small></div></li>
+  </ol>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <ol class="tl">
+    <li><time>2019 – 2022</time><div><b>Master of Computer Applications (MCA)</b> <span class="co">· Indira Gandhi National Open University</span></div></li>
+    <li><time>2015 – 2018</time><div><b>Bachelor of Computer Applications (BCA)</b> <span class="co">· Indira Gandhi National Open University</span></div></li>
+    <li><time>2014 – 2017</time><div><b>Diploma in Computer Engineering</b> <span class="co">· Ambedkar DSEU Shakarpur Campus-I</span></div></li>
+  </ol>
+</section>
+</main>
+
+<footer><div class="wrap">Always happy to talk distributed systems, platform engineering and building strong teams. Reach out on <a href="https://www.linkedin.com/in/nitinsharma649/">LinkedIn</a>.</div></footer>
+</body>
+</html>
